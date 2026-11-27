@@ -2,7 +2,7 @@
 
 junior fullstack developer · AI-augmented
 
-- timezone: UTC+3
+timezone: UTC+3
 
 ## find me
 
