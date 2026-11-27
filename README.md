@@ -1,10 +1,10 @@
 # wowori
 
-vibecoding, building random stuff.
+junior fullstack developer · AI-augmented
 
+- timezone: UTC+3
 
 ## find me
 
-- email: vonlondm@inbox.ru
-- bio: [wowori.vercel.app](https://wowori.vercel.app/)
-- github: [github.com/wowori](https://github.com/wowori)
+- email: [vonlondm@inbox.ru](mailto:vonlondm@inbox.ru)
+- site: [wowori.vercel.app](https://wowori.vercel.app/)
